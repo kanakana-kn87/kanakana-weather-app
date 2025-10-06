@@ -12,3 +12,4 @@ neutralino.js
 .storage
 *.log
 node_modules/
+.next
