@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  output: "export",
+  env: {
+    OPEN_WEATHER_API_KEY: process.env.OPEN_WEATHER_API_KEY,
+  },
   /* config options here */
 };
 
